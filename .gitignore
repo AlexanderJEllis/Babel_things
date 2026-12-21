@@ -1,0 +1,10 @@
+# Downloaded on first use by word_finder.py
+dictionaries/
+
+__pycache__/
+*.pyc
+
+# Local Claude Code settings
+.claude/
+
+.DS_Store
